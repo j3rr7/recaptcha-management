@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verification Required</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-widget" class="widget-container collapsed">
+        <div id="lure-state" class="lure-container">
+            <div class="checkbox-wrapper">
+                <input type="checkbox" id="captcha-check">
+                <label for="captcha-check" id="captcha-label">I am not a robot</label>
+            </div>
+            <div class="captcha-logo">
+                <div class="logo-spinner"></div>
+                <div class="logo-text">reCAPTCHA</div>
+                <div class="logo-links">Privacy - Terms</div>
+            </div>
+        </div>
+
+        <div id="dashboard-state" class="dashboard-container hidden">
+            <header class="context-header">
+                <h1 id="header-title">Evaluating Management Skills</h1>
+                <div id="turn-counter" class="turn-indicator">Week 1 of 10</div>
+            </header>
+
+            <section class="stat-visualization">
+                <div class="stat-bar-container">
+                    <label>Productivity</label>
+                    <div class="bar-outer"><div id="prod-bar" class="bar-inner" style="width: 60%;"></div></div>
+                </div>
+                <div class="stat-bar-container">
+                    <label>Morale</label>
+                    <div class="bar-outer"><div id="morale-bar" class="bar-inner" style="width: 60%;"></div></div>
+                </div>
+                <div class="stat-bar-container">
+                    <label>Quality</label>
+                    <div class="bar-outer"><div id="quality-bar" class="bar-inner" style="width: 60%;"></div></div>
+                </div>
+            </section>
+
+            <section id="team-roster" class="team-roster">
+
+            </section>
+
+            <section class="interaction-zone">
+                <div id="scenario-text" class="scenario-area">
+                    Loading personnel records...
+                </div>
+                <div id="decision-buttons" class="decision-grid">
+
+                </div>
+                <div id="feedback-log" class="feedback-log"></div>
+            </section>
+        </div>
+
+        <div id="overlay-screen" class="overlay hidden">
+            <div id="overlay-content" class="overlay-card">
+                <h2 id="overlay-title">Verification Failed</h2>
+                <p id="overlay-message">Incompetence Detected.</p>
+                <button id="restart-btn">Restart System</button>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="game.js"></script>
+</body>
+</html>
