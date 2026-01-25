@@ -31,7 +31,8 @@ body {
 }
 
 .widget-container {
-    background: #f9f9f9; /* CAPTCHA white */
+    background: #f9f9f9;
+    /* CAPTCHA white */
     border: 1px solid #d3d3d3;
     border-radius: 3px;
     padding: 8px;
@@ -107,9 +108,19 @@ body {
 }
 
 @keyframes shake {
-    0%, 100% { transform: translateX(0); }
-    25% { transform: translateX(-5px); }
-    75% { transform: translateX(5px); }
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-5px);
+    }
+
+    75% {
+        transform: translateX(5px);
+    }
 }
 
 /* Dashboard Styling */
@@ -125,8 +136,15 @@ body {
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .context-header {
@@ -159,7 +177,8 @@ body {
     display: flex;
     flex-direction: column;
     gap: 4px;
-    position: relative; /* For floating stats */
+    position: relative;
+    /* For floating stats */
 }
 
 .stat-bar-container label {
@@ -173,6 +192,19 @@ body {
     background: rgba(255, 255, 255, 0.1);
     border-radius: 4px;
     overflow: hidden;
+    position: relative;
+}
+
+.bar-outer::after {
+    content: '';
+    position: absolute;
+    left: var(--win-threshold, 50%);
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.3);
+    z-index: 2;
+    transform: translateX(-50%);
 }
 
 .bar-inner {
@@ -181,24 +213,41 @@ body {
 }
 
 /* Dynamic Stat Coloring */
-.bar-safe { background-color: var(--safe-green); }
-.bar-caution { background-color: var(--warning-yellow); }
-.bar-danger { background-color: var(--danger-red); }
+.bar-safe {
+    background-color: var(--safe-green);
+}
+
+.bar-caution {
+    background-color: var(--warning-yellow);
+}
+
+.bar-danger {
+    background-color: var(--danger-red);
+}
 
 .bar-failed {
     animation: flash-red 0.5s infinite;
 }
 
 @keyframes flash-red {
-    0%, 100% { background-color: var(--danger-red); }
-    50% { background-color: #7f1d1d; }
+
+    0%,
+    100% {
+        background-color: var(--danger-red);
+    }
+
+    50% {
+        background-color: #7f1d1d;
+    }
 }
 
 /* Floating Stat Changes */
 .stat-change {
     position: absolute;
-    right: 8px;      /* Tighter to the bar edge */
-    top: 0;          /* Start at the label line level */
+    right: 8px;
+    /* Tighter to the bar edge */
+    top: 0;
+    /* Start at the label line level */
     font-size: 0.75rem;
     font-weight: 800;
     font-family: var(--font-mono);
@@ -208,14 +257,59 @@ body {
 }
 
 @keyframes float-up {
-    0% { opacity: 0; transform: translateY(5px); }
-    20% { opacity: 1; transform: translateY(0); }
-    80% { opacity: 1; transform: translateY(-8px); }
-    100% { opacity: 0; transform: translateY(-12px); }
+    0% {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    20% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    80% {
+        opacity: 1;
+        transform: translateY(-8px);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
 }
 
-.stat-change.plus { color: var(--safe-green); }
-.stat-change.minus { color: var(--danger-red); }
+.opt-stats {
+    margin-top: 6px;
+    font-size: 0.75rem;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    opacity: 0.9;
+}
+
+.stat-gain {
+    color: var(--safe-green);
+    /* Light Green */
+    background: rgba(74, 222, 128, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.stat-loss {
+    color: var(--danger-red);
+    /* Light Red */
+    background: rgba(248, 113, 113, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.stat-change.plus {
+    color: var(--safe-green);
+}
+
+.stat-change.minus {
+    color: var(--danger-red);
+}
 
 .team-roster {
     display: grid;
@@ -240,8 +334,15 @@ body {
 }
 
 @keyframes actor-pulse {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.02); }
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.02);
+    }
 }
 
 .team-card .role {
@@ -276,8 +377,15 @@ body {
 }
 
 @keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0; }
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
 }
 
 .decision-grid {
@@ -287,6 +395,9 @@ body {
 }
 
 .decision-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid var(--border-color);
     color: var(--text-primary);

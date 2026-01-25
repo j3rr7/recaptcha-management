@@ -7,7 +7,7 @@ export const SCENARIOS = [
       {
         text: "Put {name} on a PIP immediately. Security first.",
         prod: 0,
-        morale: -30,
+        morale: -20,
         quality: +10,
         feedback:
           "Zero tolerance. {name} is terrified, and the team is walking on eggshells.",
@@ -36,16 +36,16 @@ export const SCENARIOS = [
     options: [
       {
         text: "Reject {name}'s delay. Ship it as is.",
-        prod: +20,
+        prod: +15,
         morale: -10,
-        quality: -20,
+        quality: -10,
         feedback: "Client is happy, for now. {name} is demoralized.",
       },
       {
         text: "Authorize the delay. {name}'s eye for detail matters.",
-        prod: -20,
+        prod: -15,
         morale: +10,
-        quality: +20,
+        quality: +15,
         feedback: "Product is polished. Pressure is mounting on {name}.",
       },
       {
@@ -64,8 +64,8 @@ export const SCENARIOS = [
     options: [
       {
         text: "Approve it. Trust {name}'s innovation.",
-        prod: -40,
-        morale: +20,
+        prod: -25,
+        morale: +15,
         quality: +10,
         feedback:
           "The rewrite took 6 months. {name} enjoyed it, but velocity plummeted.",
@@ -79,7 +79,7 @@ export const SCENARIOS = [
       },
       {
         text: "Ask {name} for a prototype first.",
-        prod: -10,
+        prod: -5,
         morale: 0,
         quality: +5,
         feedback: "Responsible management. {name} is keeping things safe.",
@@ -99,16 +99,16 @@ export const SCENARIOS = [
       },
       {
         text: "Let them figure it out. Creative friction is good.",
-        prod: -15,
-        morale: -15,
-        quality: -10,
+        prod: -10,
+        morale: -10,
+        quality: -5,
         feedback:
           "The PR stays open for a week. {name1} and {name2} are still arguing.",
       },
       {
         text: "Host a 'Hackathon' to let the team vote.",
-        prod: -20,
-        morale: +20,
+        prod: -15,
+        morale: +15,
         quality: 0,
         feedback:
           "Fun day, but {name1} and {name2}'s project is now behind schedule.",
@@ -159,9 +159,9 @@ export const SCENARIOS = [
       },
       {
         text: "Assign {name} a 'Tech Debt' week.",
-        prod: -30,
+        prod: -25,
         morale: +10,
-        quality: +20,
+        quality: +15,
         feedback: "{name} feels relieved. The board asks why progress stopped.",
       },
       {
@@ -225,9 +225,9 @@ export const SCENARIOS = [
       },
       {
         text: "Suggest {name} switches the team to tea.",
-        prod: -20,
-        morale: -30,
-        quality: -10,
+        prod: -15,
+        morale: -20,
+        quality: -5,
         feedback: "{name} and the team now officially hate you.",
       },
     ],
@@ -429,7 +429,7 @@ export const SCENARIOS = [
       {
         text: "Tell {name} to look busy like everyone else.",
         prod: 0,
-        morale: -30,
+        morale: -20,
         quality: 0,
         feedback: "{name} is now actively job hunting out of boredom.",
       },
@@ -470,17 +470,17 @@ export const SCENARIOS = [
     options: [
       {
         text: "Order pizza for {name} and request more.",
-        prod: +15,
-        morale: -20,
+        prod: +20,
+        morale: -10,
         quality: -5,
         feedback:
           "Pizza doesn't replace sleep. {name}'s productivity is erratic.",
       },
       {
         text: "Give {name} Friday afternoon off.",
-        prod: -30,
-        morale: +30,
-        quality: +10,
+        prod: -20,
+        morale: +25,
+        quality: +5,
         feedback: "{name} loves you. The Stakeholders do not.",
       },
       {
@@ -499,9 +499,9 @@ export const SCENARIOS = [
     options: [
       {
         text: "Tell {name} to make it happen anyway.",
-        prod: +30,
-        morale: -25,
-        quality: -30,
+        prod: +25,
+        morale: -10,
+        quality: -15,
         feedback:
           "{name} worked all night. The codebase is now a ticking bomb.",
       },
@@ -557,7 +557,7 @@ export const SCENARIOS = [
       {
         text: "Blame {name}. Lessons must be hard.",
         prod: 0,
-        morale: -40,
+        morale: -25,
         quality: 0,
         feedback:
           "{name} is traumatized and refuses to touch the terminal. The team thinks you're a bully.",
@@ -571,9 +571,9 @@ export const SCENARIOS = [
       },
       {
         text: "Automate recovery so {name} can't fail again.",
-        prod: -50,
-        morale: +5,
-        quality: +30,
+        prod: -25,
+        morale: +10,
+        quality: +25,
         feedback: "Expensive delay, but {name} feels more secure now.",
       },
     ],
@@ -585,7 +585,7 @@ export const SCENARIOS = [
     options: [
       {
         text: "Ask {name} to redesign it tonight.",
-        prod: -40,
+        prod: -20,
         morale: -10,
         quality: +15,
         feedback:
@@ -614,7 +614,7 @@ export const SCENARIOS = [
     options: [
       {
         text: "Tell {name} to patch it now. Stop work.",
-        prod: -40,
+        prod: -15,
         morale: -5,
         quality: +20,
         feedback: "{name} secured it, but the roadmap is officially dead.",
@@ -623,7 +623,7 @@ export const SCENARIOS = [
         text: "Ask {name} to wait until Monday.",
         prod: +10,
         morale: 0,
-        quality: -30,
+        quality: -20,
         feedback: "Roadmap met. {name} was right: we were hacked Sunday.",
       },
       {
@@ -649,7 +649,7 @@ export const SCENARIOS = [
       },
       {
         text: "Wish {name} luck and stick to the budget.",
-        prod: -30,
+        prod: -20,
         morale: -10,
         quality: -10,
         feedback:
@@ -671,8 +671,8 @@ export const SCENARIOS = [
     options: [
       {
         text: "Make {name} do it. Customer is king.",
-        prod: -50,
-        morale: -30,
+        prod: -25,
+        morale: -15,
         quality: -10,
         feedback: "API is a mess. {name} is burning out.",
       },
@@ -699,7 +699,7 @@ export const SCENARIOS = [
     options: [
       {
         text: "Drop everything to help {name} fix it.",
-        prod: -30,
+        prod: -20,
         morale: -10,
         quality: +10,
         feedback: "Bill is down, but {name} missed the release.",
@@ -714,8 +714,8 @@ export const SCENARIOS = [
       {
         text: "Make {name} move to a cheaper provider.",
         prod: 0,
-        morale: -20,
-        quality: -40,
+        morale: -15,
+        quality: -25,
         feedback: "{name} warned you: uptime is now 90%.",
       },
     ],
@@ -755,8 +755,8 @@ export const SCENARIOS = [
     options: [
       {
         text: "Pull an all-nighter with {name}.",
-        prod: -20,
-        morale: -40,
+        prod: -15,
+        morale: -25,
         quality: -5,
         feedback: "It's different, but {name} broke the Login button.",
       },
@@ -812,7 +812,7 @@ export const SCENARIOS = [
     options: [
       {
         text: "Make {name} break it into smaller functions.",
-        prod: -30,
+        prod: -25,
         morale: -15,
         quality: +30,
         feedback:
@@ -830,7 +830,7 @@ export const SCENARIOS = [
         text: "Leave it. {name} owns that module forever.",
         prod: +10,
         morale: 0,
-        quality: -20,
+        quality: -15,
         feedback:
           "{name} is now a single point of failure and can't take vacation.",
       },
@@ -843,9 +843,9 @@ export const SCENARIOS = [
     options: [
       {
         text: "Delay and fix it properly with {name}.",
-        prod: -40,
+        prod: -25,
         morale: +15,
-        quality: +35,
+        quality: +30,
         feedback:
           "Launch delayed but inclusive. {name} is proud. Board is not.",
       },
@@ -873,7 +873,7 @@ export const SCENARIOS = [
     options: [
       {
         text: "Approve {name}'s dark mode crusade.",
-        prod: -50,
+        prod: -25,
         morale: +25,
         quality: +20,
         feedback:
@@ -902,7 +902,7 @@ export const SCENARIOS = [
     options: [
       {
         text: "Approve {name}'s migration plan.",
-        prod: -60,
+        prod: -25,
         morale: +20,
         quality: +15,
         feedback:
@@ -940,7 +940,7 @@ export const SCENARIOS = [
       {
         text: "Make {name} apologize in #general.",
         prod: 0,
-        morale: -30,
+        morale: -20,
         quality: 0,
         feedback: "{name} is humiliated but the CEO appreciated it.",
       },
@@ -960,7 +960,7 @@ export const SCENARIOS = [
       {
         text: "Call {name}. This is an emergency.",
         prod: +20,
-        morale: -50,
+        morale: -25,
         quality: +10,
         feedback:
           "Bug fixed, but {name} is now totally disengaged and ignores Slack after 5 PM.",
@@ -968,13 +968,13 @@ export const SCENARIOS = [
       {
         text: "Try to fix it yourself with the intern.",
         prod: -10,
-        morale: 0,
-        quality: -40,
+        morale: -5,
+        quality: -25,
         feedback: "You and the intern made it worse. Total outage.",
       },
       {
         text: "Roll back and let {name} deal with it Monday.",
-        prod: -40,
+        prod: -25,
         morale: +20,
         quality: 0,
         feedback:
@@ -989,15 +989,15 @@ export const SCENARIOS = [
     options: [
       {
         text: "Panic pivot. Drop everything and help {name} migrate.",
-        prod: -80,
-        morale: -30,
-        quality: +40,
+        prod: -25,
+        morale: -15,
+        quality: +20,
         feedback:
           "Brutal month. {name} led the migration successfully but everyone is exhausted.",
       },
       {
         text: "Pay for extended support and give {name} time to plan.",
-        prod: -30,
+        prod: -25,
         morale: +10,
         quality: +20,
         feedback:
@@ -1007,7 +1007,7 @@ export const SCENARIOS = [
         text: "Risk it and hope support continues with {name} monitoring.",
         prod: +20,
         morale: -20,
-        quality: -50,
+        quality: -25,
         feedback:
           "Gambled and lost. Critical security patch unavailable. {name} warned you.",
       },
@@ -1020,8 +1020,8 @@ export const SCENARIOS = [
     options: [
       {
         text: "Patch it immediately and have {name} draft disclosure.",
-        prod: -50,
-        morale: -20,
+        prod: -20,
+        morale: -10,
         quality: +30,
         feedback:
           "Users appreciate transparency. {name} handled it well. Legal is overwhelmed.",
@@ -1029,16 +1029,16 @@ export const SCENARIOS = [
       {
         text: "Fix it quietly and tell {name} not to log it.",
         prod: +10,
-        morale: -40,
-        quality: -30,
+        morale: -25,
+        quality: -20,
         feedback:
           "No PR disaster. {name} is ethically conflicted and loses sleep.",
       },
       {
         text: "Fix it and have {name} audit everything else.",
-        prod: -70,
+        prod: -25,
         morale: 0,
-        quality: +50,
+        quality: +30,
         feedback:
           "{name} found 3 more issues. System is now secure but launch is delayed 2 months.",
       },
@@ -1050,23 +1050,23 @@ export const SCENARIOS = [
     options: [
       {
         text: "Respect {name}'s health and redistribute work.",
-        prod: -40,
+        prod: -25,
         morale: +20,
-        quality: -20,
+        quality: -10,
         feedback:
           "Launch is shaky but {name} comes back refreshed and grateful.",
       },
       {
         text: "Ask {name} to at least be available for questions.",
-        prod: -20,
-        morale: -30,
+        prod: -10,
+        morale: -20,
         quality: +10,
         feedback: "Launch saved. {name} returns more burned out than before.",
       },
       {
         text: "Delay launch until {name} returns.",
-        prod: -60,
-        morale: +30,
+        prod: -25,
+        morale: +25,
         quality: +20,
         feedback:
           "Board is furious. {name} feels guilty but team respects the decision.",
